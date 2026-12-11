@@ -1,15 +1,9 @@
 # RespawnTimer
 
-![Downloads](https://img.shields.io/github/downloads/MedveMarci/RespawnTimer/total)
-[![Version](https://img.shields.io/github/v/release/MedveMarci/RespawnTimer?&label=Version&color=blue)](https://github.com/MedveMarci/AutoEvent/releases/latest)
-![Framework](https://img.shields.io/badge/.NET-4.8-purple)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![Version](https://img.shields.io/github/v/release/MedveMarci/RespawnTimer?label=Version&color=d500ff)](https://github.com/MedveMarci/RespawnTimer/releases/latest) [![LabAPI Version](https://img.shields.io/badge/LabAPI_Version-1.1.7-51f4ff)](https://github.com/northwood-studios/LabAPI/releases/tag/1.1.7) [![SCP:SL Version](https://img.shields.io/badge/SCP:SL_Version-15.0-e5b200)](https://store.steampowered.com/app/700330/SCP_Secret_Laboratory/) [![Downloads](https://img.shields.io/github/downloads/MedveMarci/RespawnTimer/total?label=Downloads&color=ffbf00)](https://github.com/MedveMarci/RespawnTimer/releases) [![License](https://img.shields.io/github/license/MedveMarci/RespawnTimer?label=License&color=2ea44f)](LICENSE)
 
-> **SCP: Secret Laboratory LabAPI plugin** that shows when the next respawn wave will happen.
-
-## Support
-
-<a href='https://discord.gg/KmpA8cfaSA'><img src='https://www.allkpop.com/upload/2021/01/content/262046/1611711962-discord-button.png' height="80"></a>
+An SCP: Secret Laboratory [LabAPI](https://github.com/northwood-studios/LabAPI) plugin which shows when the next
+respawn wave will happen.
 
 ---
 
@@ -18,7 +12,7 @@
 - **Fully customizable timer** — displays round time, server TPS, spectator count, active generators and more
 - **Custom hints** — add advertisements or gameplay tips that cycle through the interface
 - **Toggle per player** — players can show or hide the timer via Server-Specific Settings
-- **Multiple variants** — compatible with [HintServiceMeow](https://github.com/MedveMarci/HintServiceMeow/releases/latest), [RueI](https://github.com/pawslee/RueI) and the base game hint system
+- **Multiple variants** — compatible with [HintServiceMeow](https://github.com/MedveMarci/HintServiceMeow/releases/latest) and the base game hint system
 - **Public API** — full C# API for other plugins to register custom placeholders
 
 ---
@@ -28,19 +22,19 @@
 1. Download the release that matches your setup from [GitHub Releases](https://github.com/MedveMarci/RespawnTimer/releases/latest):
    - `RespawnTimer.dll` — base game hint system
    - `RespawnTimer-HSM.dll` — HintServiceMeow (my fork of it you can get it, from [here](https://github.com/MedveMarci/HintServiceMeow/releases/latest))
-   - `RespawnTimer-RueI.dll` — RueI
-2. Place the `.dll` in your server's plugins folder.
-   - Linux: `~/.config/SCP Secret Laboratory/LabAPI/plugins/global/`
-   - Windows: `%appdata%/SCP Secret Laboratory/LabAPI/plugins/global/`
-3. Start the server — the timer files are generated automatically.
+2. Move the `.dll` to:
+    - Windows: `%AppData%\SCP Secret Laboratory\LabAPI\plugins\global\`
+    - Linux: `~/.config/SCP Secret Laboratory/LabAPI/plugins/global/`
+3. Start the server - the timer files are generated automatically.
 
 ---
 
 ## Configuration
 
 Timer files are stored in:
+
+- Windows: `%AppData%\SCP Secret Laboratory\LabAPI\configs\RespawnTimer\`
 - Linux: `~/.config/SCP Secret Laboratory/LabAPI/configs/RespawnTimer/`
-- Windows: `%appdata%/SCP Secret Laboratory/LabAPI/configs/RespawnTimer/`
 
 ```
 configs/
@@ -115,8 +109,7 @@ TimerAPI.UnregisterWave<MyWave>();
 ```
 
 Register RespawnTimer as a **soft** dependency where possible, so your plugin keeps working when it
-is not installed. RespawnTimer ships as three separate assemblies (`RespawnTimer`, `RespawnTimer-HSM`
-and `RespawnTimer-RueI`) that all expose the same `RespawnTimer.API.TimerAPI` type, so a hard
+is not installed. RespawnTimer ships as three separate assemblies (`RespawnTimer` and `RespawnTimer-HSM`) that all expose the same `RespawnTimer.API.TimerAPI` type, so a hard
 assembly reference binds your plugin to one specific variant. See
 [SerpentsHand](https://github.com/MedveMarci/SerpentsHand) for a reflection-based example.
 
@@ -129,7 +122,13 @@ assembly reference binds your plugin to one specific variant. See
 
 ---
 
+## Support
+
+<a href="https://discord.gg/KmpA8cfaSA"><img src="https://www.allkpop.com/upload/2021/01/content/262046/1611711962-discord-button.png" height="80"></a>
+
+---
+
 ## Credits
 
-- Original plugin by [Michal78900](https://github.com/Michal78900)
-- Maintained by **MedveMarci**
+- Original plugin made by [Michal78900](https://github.com/Michal78900)
+- Updated and maintained by [MedveMarci](https://github.com/MedveMarci)

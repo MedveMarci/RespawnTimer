@@ -33,7 +33,7 @@ public class RespawnTimer : Plugin<Config>
 
     public override string Author => "MedveMarci";
 
-    public override Version Version => new(1, 5, 0);
+    public override Version Version => new(2, 0, 0, 1);
 
     public override Version RequiredApiVersion => new(LabApiProperties.CompiledVersion);
 

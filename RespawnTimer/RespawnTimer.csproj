@@ -30,14 +30,15 @@
 
     <ItemGroup>
         <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.3" PrivateAssets="all"/>
-        <PackageReference Include="Northwood.LabAPI" Version="1.1.7"/>
         <PackageReference Include="System.Net.Http" Version="4.3.4"/>
-        <PackageReference Include="System.Text.Json" Version="10.0.9"/>
+        <PackageReference Include="System.Text.Json" Version="10.0.0" />
     </ItemGroup>
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp" HintPath="$(sl_REFERENCES)\Assembly-CSharp.dll" Publicize="true"/>
-        <Reference Include="Assembly-CSharp-firstpass" HintPath="$(sl_REFERENCES)\Assembly-CSharp-firstpass.dll"/>
+        <Reference Include="LabApi" HintPath="$(sl_references)\LabApi.dll" Private="false"/>
+        <Reference Include="YamlDotNet" HintPath="$(sl_references)\YamlDotNet.dll" Private="false"/>
+        <Reference Include="Northwood.SCPSL" HintPath="$(sl_REFERENCES)\Northwood.SCPSL.dll" Publicize="true"/>
+        <Reference Include="DigitalDust" HintPath="$(sl_REFERENCES)\DigitalDust.dll"/>
         <Reference Include="CommandSystem.Core" HintPath="$(sl_REFERENCES)\CommandSystem.Core.dll"/>
         <Reference Include="UnityEngine" HintPath="$(sl_REFERENCES)\UnityEngine.dll"/>
         <Reference Include="UnityEngine.CoreModule" HintPath="$(sl_REFERENCES)\UnityEngine.CoreModule.dll"/>

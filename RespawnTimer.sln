@@ -7,8 +7,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RespawnTimer-HSM", "Respawn
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RespawnTimer", "RespawnTimer\RespawnTimer.csproj", "{E43EEA31-56EA-4DC0-AC68-1E7557DB7DC9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RespawnTimer-RueI", "RespawnTimer-RueI\RespawnTimer-RueI.csproj", "{A07F1ECF-85B7-442D-BB71-DB12545D3AEE}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Release|x64 = Release|x64
@@ -23,10 +21,6 @@ Global
 		{398EC3D0-59E8-4F3E-A7AF-65DF74CA9402}.Release|x64.Build.0 = Release|x64
 		{398EC3D0-59E8-4F3E-A7AF-65DF74CA9402}.Debug|x64.ActiveCfg = Debug|x64
 		{398EC3D0-59E8-4F3E-A7AF-65DF74CA9402}.Debug|x64.Build.0 = Debug|x64
-		{A07F1ECF-85B7-442D-BB71-DB12545D3AEE}.Release|x64.ActiveCfg = Release|x64
-		{A07F1ECF-85B7-442D-BB71-DB12545D3AEE}.Release|x64.Build.0 = Release|x64
-		{A07F1ECF-85B7-442D-BB71-DB12545D3AEE}.Debug|x64.ActiveCfg = Debug|x64
-		{A07F1ECF-85B7-442D-BB71-DB12545D3AEE}.Debug|x64.Build.0 = Debug|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
